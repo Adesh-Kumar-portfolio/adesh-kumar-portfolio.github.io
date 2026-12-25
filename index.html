@@ -3,75 +3,44 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Adesh Kumar | Business Analyst & Photo Editing Professional</title>
+<title>Adesh Kumar | Professional Portfolio</title>
 
 <style>
 *{margin:0;padding:0;box-sizing:border-box;scroll-behavior:smooth}
-body{
-font-family:Arial, sans-serif;
-background:#0b1220;color:#e8eef8;line-height:1.7
-}
-a{text-decoration:none;color:inherit}
-header{
-background:#101c30;padding:18px 8%;
-display:flex;justify-content:space-between;align-items:center;
-position:sticky;top:0;z-index:10;border-bottom:1px solid #263750
-}
-.logo{font-size:22px;font-weight:bold;color:#55c7ff}
-nav a{margin-left:20px;color:#d8e5f5;font-size:14px}
+body{font-family:Arial,sans-serif;background:#0b1220;color:#eaf1fb;line-height:1.7}
+header{background:#101c30;padding:18px 7%;display:flex;justify-content:space-between;align-items:center;position:sticky;top:0;z-index:10;border-bottom:1px solid #294767}
+.logo{font-size:23px;font-weight:bold;color:#55c7ff}
+nav a{margin-left:16px;color:#dce9f7;text-decoration:none;font-size:14px}
 nav a:hover{color:#55c7ff}
-.hero{
-padding:85px 8%;display:flex;align-items:center;
-justify-content:space-between;gap:40px;flex-wrap:wrap;
-background:linear-gradient(120deg,#101c30,#142d4c)
-}
-.hero-text{max-width:650px}
+.hero{padding:75px 8%;display:flex;align-items:center;justify-content:space-between;gap:35px;flex-wrap:wrap;background:linear-gradient(120deg,#101c30,#173b5d)}
+.hero-text{max-width:680px}
 .hero h1{font-size:48px;line-height:1.2;margin-bottom:15px}
 .hero h1 span{color:#55c7ff}
-.hero h2{font-size:23px;color:#d6e5f8;margin-bottom:18px}
-.hero p{color:#b8c8dc;font-size:16px;margin-bottom:25px}
-.hero img{
-width:250px;height:290px;object-fit:cover;
-border-radius:18px;border:3px solid #55c7ff;
-box-shadow:0 10px 35px #0008
-}
-.btn{
-display:inline-block;padding:12px 23px;border-radius:7px;
-background:#168bd0;color:white;font-weight:bold;margin:5px;
-transition:.3s
-}
-.btn:hover{background:#36b8f4;transform:translateY(-3px)}
-section{padding:65px 8%}
-.section-title{
-font-size:30px;margin-bottom:30px;color:#55c7ff;
-border-bottom:2px solid #294767;padding-bottom:10px
-}
-.about p{color:#bdcadd;max-width:950px}
-.grid{
-display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));
-gap:20px
-}
-.card{
-background:#142238;padding:24px;border-radius:12px;
-border:1px solid #263d5b;transition:.3s
-}
-.card:hover{transform:translateY(-5px);border-color:#55c7ff}
-.card h3{color:#62caff;margin-bottom:12px}
-.card p,.card li{color:#bdcadd;font-size:14px}
+.hero h2{font-size:22px;margin-bottom:15px;color:#c7ddf5}
+.hero p{color:#bdcadd;margin-bottom:20px}
+.hero img{width:245px;height:285px;object-fit:cover;border-radius:15px;border:3px solid #55c7ff}
+.btn{display:inline-block;padding:11px 22px;background:#168bd0;color:white;text-decoration:none;border-radius:7px;margin:5px;font-weight:bold}
+section{padding:60px 8%}
+.section-title{font-size:30px;color:#55c7ff;margin-bottom:25px;border-bottom:2px solid #294767;padding-bottom:10px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px}
+.card,.project-card{background:#142238;padding:23px;border-radius:13px;border:1px solid #294767;transition:.3s}
+.card:hover,.project-card:hover{transform:translateY(-5px);border-color:#55c7ff}
+.card h3,.project-card h3{color:#65caff;margin-bottom:10px}
+.card p,.card li,.project-card p{color:#bdcadd;font-size:14px}
 .card ul{padding-left:18px}
-.tag{
-display:inline-block;background:#203b59;color:#78d1ff;
-padding:6px 12px;border-radius:20px;margin:5px;font-size:13px
-}
-.highlight{color:#65d0ff;font-weight:bold}
-footer{
-text-align:center;padding:30px;background:#101c30;color:#aebed1
-}
+.highlight{color:#65caff!important;font-weight:bold}
+.tag{display:inline-block;background:#203b59;color:#78d1ff;padding:6px 12px;border-radius:20px;margin:5px;font-size:13px}
+.about-text{color:#bdcadd;max-width:950px}
+.project-icon{width:65px;height:65px;border-radius:14px;display:flex;align-items:center;justify-content:center;font-size:22px;font-weight:bold;margin-bottom:15px;background:#176caa;color:white}
+.project-card img{width:100%;height:190px;object-fit:contain;background:#0b1220;border-radius:8px;margin-top:12px}
+.image-placeholder{display:none;height:190px;background:#0b1220;border:1px dashed #55c7ff;border-radius:8px;color:#78d1ff;place-items:center;text-align:center;padding:15px;font-size:14px;margin-top:12px}
 .contact a{color:#65caff}
-@media(max-width:700px){
+footer{text-align:center;padding:28px;background:#101c30;color:#aebed1}
+@media(max-width:750px){
 header{flex-direction:column;gap:12px}
-nav a{margin:6px;font-size:12px}
-.hero{padding:55px 7%;text-align:center;justify-content:center}
+nav{text-align:center}
+nav a{display:inline-block;margin:5px;font-size:12px}
+.hero{justify-content:center;text-align:center;padding:50px 7%}
 .hero h1{font-size:36px}
 .hero img{width:210px;height:245px}
 section{padding:45px 7%}
@@ -88,6 +57,7 @@ section{padding:45px 7%}
 <a href="#experience">Experience</a>
 <a href="#analytics">Analytics</a>
 <a href="#skills">Skills</a>
+<a href="#education">Education</a>
 <a href="#projects">Projects</a>
 <a href="#contact">Contact</a>
 </nav>
@@ -97,36 +67,32 @@ section{padding:45px 7%}
 <div class="hero">
 <div class="hero-text">
 <h1>ADESH <span>KUMAR</span></h1>
-<h2>Business Analytics | Data Analytics | Photo Editing</h2>
+<h2>Business Analyst | Data Analyst | Photo Editing Professional</h2>
 <p>
-Experienced Photo Editing and Graphic Design Professional
-with 18+ years of industry experience, currently transitioning
-towards Business Analytics and Data Analytics.
-Interested in combining creative expertise with data-driven
-business insights and problem-solving.
+Photo Editing and Graphic Design Professional with 18+ years
+of experience. Currently pursuing Data Analyst and Business
+Analyst training, with a primary career focus on Business Analytics.
 </p>
 <a class="btn" href="#contact">Contact Me</a>
-<a class="btn" href="#projects">View My Projects</a>
+<a class="btn" href="#projects">Explore Projects</a>
 </div>
-
-<img src="profile.jpg" alt="Adesh Kumar Professional Profile Photo">
+<img src="profile.jpg" alt="Adesh Kumar">
 </div>
 
 <!-- ABOUT -->
-<section id="about" class="about">
-<h2 class="section-title">Professional Profile</h2>
-<p>
+<section id="about">
+<h2 class="section-title">About Me</h2>
+<p class="about-text">
 I am a creative and detail-oriented professional with over
 18 years of experience in Photo Editing, Retouching,
 Graphic Design and Digital Imaging. I have worked with
 international clients and companies across the USA and Australia.
 <br><br>
-Alongside my professional creative career, I am pursuing
-a Data Analyst and Business Analyst program, expected to be
-completed in January 2027. My primary career goal is to move
-into Business Analytics, while continuing to build my expertise
-in Data Analytics and applying my professional experience
-in a new analytical role.
+Alongside my creative career, I am pursuing a professional
+Data Analyst and Business Analyst program, expected to be
+completed in January 2027. My primary career goal is Business
+Analytics, followed by opportunities in Data Analytics,
+while continuing to maintain my expertise in Photo Editing.
 </p>
 </section>
 
@@ -139,53 +105,41 @@ in a new analytical role.
 <h3>Opus Merchandising Pvt. Ltd.</h3>
 <p class="highlight">Remote Photo Editor | Sep 2024 – Present</p>
 <ul>
-<li>Real estate photo editing and retouching.</li>
-<li>Sky replacement and image enhancement.</li>
-<li>Object addition and removal.</li>
-<li>Color correction and image quality control.</li>
+<li>Real Estate Photo Editing</li>
+<li>Sky Replacement and Retouching</li>
+<li>Object Addition and Removal</li>
+<li>Color Correction and Enhancement</li>
 </ul>
 </div>
 
 <div class="card">
 <h3>SWFL360.com – Florida, USA</h3>
 <p class="highlight">Freelance Photo Editor | Jul 2017 – May 2026</p>
-<ul>
-<li>Real estate photography editing.</li>
-<li>Professional image retouching.</li>
-<li>Image enhancement for international clients.</li>
-</ul>
+<p>Real Estate Photo Editing, Professional Retouching and International Client Projects.</p>
 </div>
 
 <div class="card">
-<h3>EYECOM IMAGING – Melbourne, Australia</h3>
+<h3>EYECOM IMAGING – Australia</h3>
 <p class="highlight">Freelance Photo Editor | Feb 2011 – Jun 2017</p>
-<ul>
-<li>Professional photo editing.</li>
-<li>Image correction and retouching.</li>
-<li>International client projects.</li>
-</ul>
+<p>Professional Photo Editing, Image Correction and Retouching.</p>
 </div>
 
 <div class="card">
-<h3>Flatworld Solutions Pvt. Ltd. – Bangalore</h3>
+<h3>Flatworld Solutions – Bangalore</h3>
 <p class="highlight">Graphic Analyst | May 2010 – Aug 2011</p>
-<ul>
-<li>Product and luxury image retouching.</li>
-<li>Packaging, vehicle and jewellery editing.</li>
-<li>Wedding photo editing and restoration.</li>
-</ul>
+<p>Product Retouching, Packaging, Jewellery, Vehicle, Wedding and Image Restoration.</p>
 </div>
 
 <div class="card">
 <h3>Rainbow Color Lab – Bangalore</h3>
 <p class="highlight">Photographer & Photo Editor | Nov 2007 – Apr 2010</p>
-<p>Photography, digital image editing and photo enhancement.</p>
+<p>Photography, Image Processing and Photo Editing.</p>
 </div>
 
 <div class="card">
 <h3>Bhasin Studio & Color Lab – Shimla</h3>
 <p class="highlight">Photographer & Photo Editor | May 2004 – Oct 2007</p>
-<p>Photography, image processing and professional photo editing.</p>
+<p>Photography, Digital Imaging and Professional Photo Editing.</p>
 </div>
 
 </div>
@@ -198,26 +152,18 @@ in a new analytical role.
 
 <div class="card">
 <h3>Business Analytics</h3>
-<p class="highlight">Primary Career Goal</p>
-<p>
-Developing skills in business analysis, KPI tracking,
-business reporting, performance analysis and
-data-driven decision-making.
-</p>
+<p class="highlight">Primary Career Interest</p>
+<p>Business Analysis, KPI Tracking, Business Reporting, Performance Analysis and Data-Driven Decision Making.</p>
 </div>
 
 <div class="card">
 <h3>Data Analytics</h3>
-<p class="highlight">Currently Pursuing – Expected Jan 2027</p>
-<p>
-Currently undertaking a professional Data Analyst
-and Business Analyst program, with practical learning
-in data analysis, visualization and reporting.
-</p>
+<p class="highlight">Currently Pursuing | Expected Jan 2027</p>
+<p>Professional training in Data Analytics and Business Analytics, including practical tools and analytical techniques.</p>
 </div>
 
 <div class="card">
-<h3>Analytical Skills</h3>
+<h3>Analytical Capabilities</h3>
 <ul>
 <li>Data Cleaning and Analysis</li>
 <li>Business Reporting</li>
@@ -232,7 +178,7 @@ in data analysis, visualization and reporting.
 
 <!-- SKILLS -->
 <section id="skills">
-<h2 class="section-title">Technical Skills & Expertise</h2>
+<h2 class="section-title">Technical Skills</h2>
 
 <div class="card">
 <h3>Photo Editing & Graphic Design</h3>
@@ -274,7 +220,7 @@ in data analysis, visualization and reporting.
 </div>
 
 <div class="card">
-<h3>B.Sc. – Science</h3>
+<h3>B.Sc. Science</h3>
 <p>CCS University | 2007</p>
 </div>
 
@@ -289,65 +235,65 @@ in data analysis, visualization and reporting.
 </div>
 
 <div class="card">
-<h3>Additional Certifications</h3>
+<h3>Certifications</h3>
 <ul>
-<li>Personality Development – AIHT, 2010</li>
-<li>Cisco CCNA & N+ – Jetking, 2010</li>
-<li>ADCHN Diploma – World Net Technology, 2008</li>
+<li>Personality Development – AIHT</li>
+<li>Cisco CCNA & N+ – Jetking</li>
+<li>ADCHN Diploma – World Net Technology</li>
 </ul>
 </div>
 
 </div>
 </section>
 
-<!-- PROJECTS -->
+<!-- PROJECT GALLERY -->
 <section id="projects">
-<h2 class="section-title">Featured Projects & Portfolio</h2>
+<h2 class="section-title">My Projects Portfolio</h2>
+<p class="about-text" style="margin-bottom:25px">
+Explore my practical projects in Data Analytics and Business Analytics.
+Project screenshots will appear in the cards below.
+</p>
+
 <div class="grid">
 
-<div class="card">
-<h3>India Education Performance Dashboard</h3>
-<p class="highlight">Data Analytics | Power BI</p>
-<p>
-An education performance dashboard focused on
-district-level and state-level performance indicators,
-average scores and data-driven insights.
-</p>
+<div class="project-card">
+<div class="project-icon">XL</div>
+<h3>Excel Projects</h3>
+<p>Data Cleaning, Pivot Tables, Reports and Analysis.</p>
+<img src="excel-project.jpg" alt="Excel Project" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'">
+<div class="image-placeholder">Excel Project Screenshot<br>Upload: excel-project.jpg</div>
 </div>
 
-<div class="card">
-<h3>Real Estate Photo Editing</h3>
-<p class="highlight">Professional Photo Editing</p>
-<p>
-Real estate image enhancement, sky replacement,
-color correction and professional retouching.
-</p>
+<div class="project-card">
+<div class="project-icon">SQL</div>
+<h3>SQL Projects</h3>
+<p>Database Queries, Data Extraction and Analysis.</p>
+<img src="sql-project.jpg" alt="SQL Project" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'">
+<div class="image-placeholder">SQL Project Screenshot<br>Upload: sql-project.jpg</div>
 </div>
 
-<div class="card">
-<h3>Product & Creative Image Editing</h3>
-<p class="highlight">Graphic Design & Retouching</p>
-<p>
-Product retouching, image restoration, color correction
-and digital image enhancement.
-</p>
+<div class="project-card">
+<div class="project-icon">BI</div>
+<h3>Power BI Dashboards</h3>
+<p>Interactive Dashboards, KPIs and Data Visualization.</p>
+<img src="powerbi-project.jpg" alt="Power BI Dashboard" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'">
+<div class="image-placeholder">Power BI Dashboard Screenshot<br>Upload: powerbi-project.jpg</div>
 </div>
 
-<div class="card">
-<h3>Business Analytics Projects</h3>
-<p class="highlight">Business Analysis</p>
-<p>
-Business reporting, KPI analysis and analytical
-projects as part of ongoing professional training.
-</p>
+<div class="project-card">
+<div class="project-icon">PY</div>
+<h3>Python Projects</h3>
+<p>Pandas, NumPy, Data Analysis and Visualization.</p>
+<img src="python-project.jpg" alt="Python Project" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'">
+<div class="image-placeholder">Python Project Screenshot<br>Upload: python-project.jpg</div>
 </div>
 
 </div>
 </section>
 
 <!-- CONTACT -->
-<section id="contact" class="contact">
-<h2 class="section-title">Let's Connect</h2>
+<section id="contact">
+<h2 class="section-title">Contact Me</h2>
 <div class="card">
 <p><strong>Name:</strong> Adesh Kumar</p>
 <p><strong>Phone:</strong> <a href="tel:9096130913">9096130913</a></p>
@@ -360,7 +306,7 @@ projects as part of ongoing professional training.
 
 <footer>
 <p>© 2026 Adesh Kumar | Professional Portfolio</p>
-<p>Photo Editing • Data Analytics • Business Analytics</p>
+<p>Business Analytics • Data Analytics • Photo Editing</p>
 </footer>
 
 </body>
